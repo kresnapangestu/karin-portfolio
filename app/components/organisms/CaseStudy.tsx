@@ -5,7 +5,10 @@ import { MetricStat } from "../molecules/MetricStat";
 
 export function CaseStudy() {
   return (
-    <section id="case" className="scroll-mt-24 bg-[var(--paper-warm)] py-[clamp(88px,12vw,180px)]">
+    <section
+      id="case"
+      className="scroll-mt-24 bg-[var(--paper-warm)] py-[clamp(88px,12vw,180px)]"
+    >
       <div className="mx-auto max-w-[1440px] px-[clamp(20px,4vw,48px)]">
         <Reveal>
           <SectionHeading
@@ -16,7 +19,7 @@ export function CaseStudy() {
                 in depth
               </>
             }
-            meta={'Lumière Skin, "Second Skin" launch 2025'}
+            meta={'eBright Skin, "Second Skin" launch 2025'}
             className="mb-[clamp(32px,4vw,56px)]"
           />
         </Reveal>
@@ -36,10 +39,15 @@ export function CaseStudy() {
                 i < CASE_ROWS.length - 1 ? "border-b border-[var(--line)]" : ""
               }`}
             >
-              <span className="min-w-[120px] flex-none text-[17px]" style={{ fontFamily: "var(--font-label)", fontWeight: 700 }}>
+              <span
+                className="min-w-[120px] flex-none text-[17px]"
+                style={{ fontFamily: "var(--font-label)", fontWeight: 700 }}
+              >
                 {row.label}
               </span>
-              <p className="m-0 flex-[1_1_min(360px,100%)] text-base leading-[1.65] text-[var(--ink)]">{row.body}</p>
+              <p className="m-0 flex-[1_1_min(360px,100%)] text-base leading-[1.65] text-[var(--ink)]">
+                {row.body}
+              </p>
             </div>
           </Reveal>
         ))}

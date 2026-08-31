@@ -1,262 +1,1500 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Visual reference build. Not the production app. Layout, spacing and type here are the truth; copy marked placeholder in docs/karin-design-system.md §7 is not. -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,700;1,6..96,400&family=Instrument+Sans:wght@400;500&family=Tangerine:wght@400&display=swap" rel="stylesheet">
-<link rel="icon" href="../../public/assets/favicon-k.png" type="image/png" sizes="256x256">
-<link rel="apple-touch-icon" href="../../public/assets/favicon-k.png">
-<title>Layla Roseanne Karin, Social Media and KOL Specialist</title>
-<style>
-  body { margin: 0; overflow-x: hidden; background: #FFFFFF; color: #2E2B28; font-family: 'Instrument Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
-  * { box-sizing: border-box; }
-  a { color: #2E2B28; text-decoration: none; }
-  a:hover { color: #A64E48; }
-  ::selection { background: #FAD9DD; }
-  @keyframes riseIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
-  @keyframes washIn { from { opacity: 0; } to { opacity: 1; } }
-  @keyframes settleIn { from { opacity: 0; transform: scale(1.02); } to { opacity: 1; transform: none; } }
-  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; } }
-</style>
-</head>
-<body>
-<header style="position: sticky; top: 0; z-index: 20; background: rgba(247,245,241,0.86); backdrop-filter: saturate(1.1) blur(6px); box-shadow: 0 1px 0 rgba(46,43,40,.06);">
-  <div style="max-width: 1440px; margin: 0 auto; padding: 12px clamp(16px,4vw,48px); min-height: 60px; display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 8px 20px;">
-    <a href="#top" style="display: flex; align-items: center; gap: 11px; white-space: nowrap;">
-      <img src="../../public/assets/logo-k.png" alt="" style="width: 40px; height: auto; display: block; flex: 0 0 auto;"></a>
-    <nav style="display: flex; align-items: baseline; gap: 8px clamp(12px,2.4vw,34px); font-size: clamp(12px,1.05vw,13px); color: #6F6B66; flex-wrap: wrap; justify-content: flex-end;">
-      <a href="#practices" style="color: #6F6B66;">Practices</a>
-      <a href="#work" style="color: #6F6B66;">Work</a>
-      <a href="#case" style="color: #6F6B66;">Case study</a>
-      <a href="#results" style="color: #6F6B66;">Results</a>
-      <a href="#contact" style="color: #2E2B28; border-bottom: 1px solid #A64E48; padding-bottom: 2px;">Contact</a>
-    </nav>
-  </div>
-</header>
-
-<section id="top" style="position: relative; overflow: hidden; min-height: min(92svh, 900px); display: flex; flex-direction: column; background: linear-gradient(180deg,#FFFFFF 0%, #FDFBF8 55%, #F7F5F1 100%);">
-  <div style="position: absolute; inset: 0; background-image: url('../../public/assets/hero-wash.png'); background-size: 145% auto; background-position: 50% 128%; background-repeat: no-repeat; opacity: .72; animation: washIn 600ms ease-out both; pointer-events: none;"></div>
-
-  <div style="position: relative; max-width: 1440px; width: 100%; margin: 0 auto; padding: clamp(20px,3vw,34px) clamp(20px,4vw,48px) 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px clamp(12px,3vw,40px); font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 700; font-size: clamp(10.5px,1.05vw,13px); letter-spacing: .02em; color: #2E2B28;">
-    <span>Social Media Specialist</span>
-    <span>KOL Specialist</span>
-    <span>Digital Marketing</span>
-  </div>
-
-  <div style="position: relative; flex: 1; max-width: 1440px; width: 100%; margin: 0 auto; padding: 0 clamp(20px,4vw,48px); display: flex; flex-wrap: wrap; align-items: flex-end; gap: clamp(24px,4vw,64px);">
-    <div style="flex: 1 1 min(430px,100%); padding: clamp(40px,9vw,120px) 0 clamp(32px,6vw,88px); min-width: 0;">
-      <h1 style="margin: 0; font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-weight: 400; font-size: clamp(3.4rem,11vw,9.4rem); line-height: 1.02; letter-spacing: .01em; color: #2E2B28;">
-        <span style="display: block; animation: riseIn 500ms ease-out both;">Layla</span>
-        <span style="display: block; animation: riseIn 500ms 40ms ease-out both;">Roseanne</span>
-        <span style="display: block; animation: riseIn 500ms 80ms ease-out both;">Karin</span>
-      </h1>
-      <p style="margin: clamp(24px,3vw,38px) 0 0; max-width: 46ch; font-size: clamp(1rem,1.15vw,1.125rem); line-height: 1.65; color: #6F6B66; animation: riseIn 500ms 140ms ease-out both;">I build social and creator programs for beauty and lifestyle brands in Indonesia: content systems, KOL casting, and the paid layer that carries them.</p>
-      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; margin-top: clamp(26px,3vw,40px); animation: riseIn 500ms 200ms ease-out both;">
-        <a href="#contact" style="display: inline-flex; align-items: center; min-height: 44px; padding: 13px 28px; border-radius: 999px; background: #6B4A3A; color: #FAF8F5; font-size: 15px; font-weight: 500; transition: transform 160ms ease, background 160ms ease;" style-hover="background: #7A5644; transform: translateY(-1px); color: #FAF8F5;">Send the brief</a>
-        <a href="#work" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; color: #2E2B28; border-bottom: 1px solid rgba(166,78,72,.55); padding-bottom: 2px;">See selected work</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Visual reference build. Not the production app. Layout, spacing and type here are the truth; copy marked placeholder in docs/karin-design-system.md §7 is not. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,700;1,6..96,400&family=Instrument+Sans:wght@400;500&family=Tangerine:wght@400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      href="../../public/assets/favicon-k.png"
+      type="image/png"
+      sizes="256x256"
+    />
+    <link rel="apple-touch-icon" href="../../public/assets/favicon-k.png" />
+    <title>Layla Roseanne Karin, Social Media and KOL Specialist</title>
+    <style>
+      body {
+        margin: 0;
+        overflow-x: hidden;
+        background: #ffffff;
+        color: #2e2b28;
+        font-family: "Instrument Sans", system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      a {
+        color: #2e2b28;
+        text-decoration: none;
+      }
+      a:hover {
+        color: #a64e48;
+      }
+      ::selection {
+        background: #fad9dd;
+      }
+      @keyframes riseIn {
+        from {
+          opacity: 0;
+          transform: translateY(16px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      @keyframes washIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+      @keyframes settleIn {
+        from {
+          opacity: 0;
+          transform: scale(1.02);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 1ms !important;
+          transition-duration: 1ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header
+      style="
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: rgba(247, 245, 241, 0.86);
+        backdrop-filter: saturate(1.1) blur(6px);
+        box-shadow: 0 1px 0 rgba(46, 43, 40, 0.06);
+      "
+    >
+      <div
+        style="
+          max-width: 1440px;
+          margin: 0 auto;
+          padding: 12px clamp(16px, 4vw, 48px);
+          min-height: 60px;
+          display: flex;
+          align-items: baseline;
+          justify-content: space-between;
+          flex-wrap: wrap;
+          gap: 8px 20px;
+        "
+      >
+        <a
+          href="#top"
+          style="
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            white-space: nowrap;
+          "
+        >
+          <img
+            src="../../public/assets/logo-k.png"
+            alt=""
+            style="width: 40px; height: auto; display: block; flex: 0 0 auto"
+        /></a>
+        <nav
+          style="
+            display: flex;
+            align-items: baseline;
+            gap: 8px clamp(12px, 2.4vw, 34px);
+            font-size: clamp(12px, 1.05vw, 13px);
+            color: #6f6b66;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+          "
+        >
+          <a href="#practices" style="color: #6f6b66">Practices</a>
+          <a href="#work" style="color: #6f6b66">Work</a>
+          <a href="#case" style="color: #6f6b66">Case study</a>
+          <a href="#results" style="color: #6f6b66">Results</a>
+          <a
+            href="#contact"
+            style="
+              color: #2e2b28;
+              border-bottom: 1px solid #a64e48;
+              padding-bottom: 2px;
+            "
+            >Contact</a
+          >
+        </nav>
       </div>
-    </div>
+    </header>
 
-    <div style="flex: 1 1 min(280px,100%); align-self: flex-end; display: flex; justify-content: flex-end; margin-bottom: calc(-1 * clamp(26px,5vw,72px)); animation: settleIn 900ms ease-out both; min-width: 0;">
-      <img src="../../public/assets/karin-portrait.png" alt="Layla Roseanne Karin, social media and KOL specialist" style="width: clamp(200px,44vw,470px); height: auto; display: block; filter: saturate(.96);">
-    </div>
-  </div>
-</section>
+    <section
+      id="top"
+      style="
+        position: relative;
+        overflow: hidden;
+        min-height: min(92svh, 900px);
+        display: flex;
+        flex-direction: column;
+        background: linear-gradient(
+          180deg,
+          #ffffff 0%,
+          #fdfbf8 55%,
+          #f7f5f1 100%
+        );
+      "
+    >
+      <div
+        style="
+          position: absolute;
+          inset: 0;
+          background-image: url(&quot;../../public/assets/hero-wash.png&quot;);
+          background-size: 145% auto;
+          background-position: 50% 128%;
+          background-repeat: no-repeat;
+          opacity: 0.72;
+          animation: washIn 600ms ease-out both;
+          pointer-events: none;
+        "
+      ></div>
 
-<section style="padding: clamp(88px,12vw,180px) clamp(20px,4vw,48px);">
-  <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px,100%),1fr)); gap: clamp(32px,5vw,88px); align-items: start;">
-    <p style="grid-column: span 1; margin: 0; max-width: 52ch; font-size: clamp(1.05rem,1.4vw,1.35rem); line-height: 1.62; color: #2E2B28;">I've spent the last few years inside Indonesian beauty and lifestyle brands, mostly in the messy middle, the part where a content calendar has to survive real production, and a creator list has to survive real budgets. I run social as a system: voice, format, cadence. Then I cast the creators who can carry it and buy the media that makes it land.</p>
-    <div style="display: flex; flex-direction: column; gap: 0;">
-      <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 24px; padding: 18px 0; border-bottom: 1px solid #E8E2DA;"><span style="font-size: 14px; color: #6F6B66;">Years active</span><span style="font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 700; font-size: 18px;">2023 to present</span></div>
-      <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 24px; padding: 18px 0; border-bottom: 1px solid #E8E2DA;"><span style="font-size: 14px; color: #6F6B66;">Based in</span><span style="font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 700; font-size: 18px;">Bandung, Indonesia</span></div>
-      <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 24px; padding: 18px 0; border-bottom: 1px solid #E8E2DA;"><span style="font-size: 14px; color: #6F6B66;">Verticals</span><span style="font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 700; font-size: 18px;">Beauty and Fashion</span></div>
-      <div style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 20px;">
-        <span style="background: #FAD9DD; color: #2E2B28; font-size: 13px; padding: 5px 13px; border-radius: 999px;">Beauty</span>
-        <span style="background: #FAD9DD; color: #2E2B28; font-size: 13px; padding: 5px 13px; border-radius: 999px;">Fashion</span>
+      <div
+        style="
+          position: relative;
+          max-width: 1440px;
+          width: 100%;
+          margin: 0 auto;
+          padding: clamp(20px, 3vw, 34px) clamp(20px, 4vw, 48px) 0;
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: space-between;
+          align-items: baseline;
+          gap: 6px clamp(12px, 3vw, 40px);
+          font-family: &quot;Bodoni Moda&quot;, Didot, Georgia, serif;
+          font-weight: 700;
+          font-size: clamp(10.5px, 1.05vw, 13px);
+          letter-spacing: 0.02em;
+          color: #2e2b28;
+        "
+      >
+        <span>Social Media Specialist</span>
+        <span>KOL Specialist</span>
+        <span>Digital Marketing</span>
       </div>
-    </div>
-  </div>
-</section>
 
-<section id="practices" style="background: #F7F5F1; padding: clamp(88px,12vw,180px) clamp(20px,4vw,48px);">
-  <div style="max-width: 1200px; margin: 0 auto;">
-    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: clamp(40px,6vw,80px);">
-      <h2 style="margin: 0; font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-weight: 400; font-size: clamp(2.1rem,5vw,4.1rem); line-height: 1; letter-spacing: .01em;">Three practices</h2>
-      <span style="font-size: 14px; color: #6F6B66;">One team of one, three ways in</span>
-    </div>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px,100%),1fr)); gap: clamp(36px,5vw,72px);">
-      <div>
-        <h3 style="margin: 0 0 14px; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 700; font-size: clamp(1.2rem,1.6vw,1.5rem);">Social Media</h3>
-        <p style="margin: 0 0 22px; font-size: 15px; line-height: 1.65; color: #6F6B66; max-width: 34ch;">Voice, format and cadence written once, then run weekly without drift.</p>
-        <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; font-size: 14px; color: #2E2B28;">
-          <li>Channel strategy &amp; content pillars</li>
-          <li>Monthly calendar &amp; production brief</li>
-          <li>Community &amp; comment governance</li>
-          <li>Monthly performance read</li>
-        </ul>
-      </div>
-      <div>
-        <h3 style="margin: 0 0 14px; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 700; font-size: clamp(1.2rem,1.6vw,1.5rem);">KOL &amp; Creators</h3>
-        <p style="margin: 0 0 22px; font-size: 15px; line-height: 1.65; color: #6F6B66; max-width: 34ch;">Casting on fit and comment quality, not follower count. Briefs creators actually enjoy.</p>
-        <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; font-size: 14px; color: #2E2B28;">
-          <li>Creator sourcing &amp; vetting</li>
-          <li>Rate negotiation &amp; contracting</li>
-          <li>Brief writing &amp; content review</li>
-          <li>Whitelisting &amp; usage rights</li>
-        </ul>
-      </div>
-      <div>
-        <h3 style="margin: 0 0 14px; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 700; font-size: clamp(1.2rem,1.6vw,1.5rem);">Digital Marketing</h3>
-        <p style="margin: 0 0 22px; font-size: 15px; line-height: 1.65; color: #6F6B66; max-width: 34ch;">The paid layer that carries what already works organically. Nothing else.</p>
-        <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; font-size: 14px; color: #2E2B28;">
-          <li>Meta &amp; TikTok campaign build</li>
-          <li>Creative testing framework</li>
-          <li>Funnel &amp; landing page review</li>
-          <li>Weekly spend &amp; ROAS reporting</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="work" style="padding: clamp(88px,12vw,180px) clamp(20px,4vw,48px);">
-  <div style="max-width: 1440px; margin: 0 auto;">
-    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: clamp(36px,5vw,64px);">
-      <h2 style="margin: 0; font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-weight: 400; font-size: clamp(2.1rem,5vw,4.1rem); line-height: 1; letter-spacing: .01em;">Selected work</h2>
-      <span style="font-size: 14px; color: #6F6B66;">Three selected campaigns, 2024 to 2026</span>
-    </div>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px,100%),1fr)); gap: clamp(28px,3.5vw,56px) clamp(24px,3vw,44px);">
-      
-        <article>
-          <div style="position: relative; width: 100%; aspect-ratio: 4 / 5; background: #F7F5F1; overflow: hidden;">
-            <div style="width:100%;height:100%;min-height:inherit;display:flex;align-items:center;justify-content:center;background:#F0EBE4;color:#9A938C;font-size:13px;letter-spacing:.02em;">Campaign still, 4:5</div>
+      <div
+        style="
+          position: relative;
+          flex: 1;
+          max-width: 1440px;
+          width: 100%;
+          margin: 0 auto;
+          padding: 0 clamp(20px, 4vw, 48px);
+          display: flex;
+          flex-wrap: wrap;
+          align-items: flex-end;
+          gap: clamp(24px, 4vw, 64px);
+        "
+      >
+        <div
+          style="
+            flex: 1 1 min(430px, 100%);
+            padding: clamp(40px, 9vw, 120px) 0 clamp(32px, 6vw, 88px);
+            min-width: 0;
+          "
+        >
+          <h1
+            style="
+              margin: 0;
+              font-family:
+                &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+              font-weight: 400;
+              font-size: clamp(3.4rem, 11vw, 9.4rem);
+              line-height: 1.02;
+              letter-spacing: 0.01em;
+              color: #2e2b28;
+            "
+          >
+            <span style="display: block; animation: riseIn 500ms ease-out both"
+              >Layla</span
+            >
+            <span
+              style="display: block; animation: riseIn 500ms 40ms ease-out both"
+              >Roseanne</span
+            >
+            <span
+              style="display: block; animation: riseIn 500ms 80ms ease-out both"
+              >Karin</span
+            >
+          </h1>
+          <p
+            style="
+              margin: clamp(24px, 3vw, 38px) 0 0;
+              max-width: 46ch;
+              font-size: clamp(1rem, 1.15vw, 1.125rem);
+              line-height: 1.65;
+              color: #6f6b66;
+              animation: riseIn 500ms 140ms ease-out both;
+            "
+          >
+            I build social and creator programs for beauty and lifestyle brands
+            in Indonesia: content systems, KOL casting, and the paid layer that
+            carries them.
+          </p>
+          <div
+            style="
+              display: flex;
+              flex-wrap: wrap;
+              align-items: center;
+              gap: 16px 24px;
+              margin-top: clamp(26px, 3vw, 40px);
+              animation: riseIn 500ms 200ms ease-out both;
+            "
+          >
+            <a
+              href="#contact"
+              style="
+                display: inline-flex;
+                align-items: center;
+                min-height: 44px;
+                padding: 13px 28px;
+                border-radius: 999px;
+                background: #6b4a3a;
+                color: #faf8f5;
+                font-size: 15px;
+                font-weight: 500;
+                transition:
+                  transform 160ms ease,
+                  background 160ms ease;
+              "
+              style-hover="background: #7A5644; transform: translateY(-1px); color: #FAF8F5;"
+              >Send the brief</a
+            >
+            <a
+              href="#work"
+              style="
+                display: inline-flex;
+                align-items: center;
+                min-height: 44px;
+                font-size: 15px;
+                color: #2e2b28;
+                border-bottom: 1px solid rgba(166, 78, 72, 0.55);
+                padding-bottom: 2px;
+              "
+              >See selected work</a
+            >
           </div>
-          <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-top: 16px;">
-            <h3 style="margin: 0; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 700; font-size: clamp(1.05rem,1.3vw,1.25rem);">Lumière Skin</h3>
-            <span style="font-size: 13px; color: #6F6B66; white-space: nowrap;">2025</span>
-          </div>
-          <p style="margin: 6px 0 0; font-size: 14px; color: #6F6B66;">Social system and KOL casting</p>
-          <p style="margin: 10px 0 0; font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-size: clamp(1.35rem,1.9vw,1.7rem); color: #A64E48;">4.1× ROAS</p>
-        </article>
-      
-        <article>
-          <div style="position: relative; width: 100%; aspect-ratio: 4 / 5; background: #F7F5F1; overflow: hidden;">
-            <div style="width:100%;height:100%;min-height:inherit;display:flex;align-items:center;justify-content:center;background:#F0EBE4;color:#9A938C;font-size:13px;letter-spacing:.02em;">Campaign still, 4:5</div>
-          </div>
-          <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-top: 16px;">
-            <h3 style="margin: 0; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 700; font-size: clamp(1.05rem,1.3vw,1.25rem);">Halo Derma</h3>
-            <span style="font-size: 13px; color: #6F6B66; white-space: nowrap;">2025</span>
-          </div>
-          <p style="margin: 6px 0 0; font-size: 14px; color: #6F6B66;">Launch content and paid</p>
-          <p style="margin: 10px 0 0; font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-size: clamp(1.35rem,1.9vw,1.7rem); color: #A64E48;">3.4× ROAS in month one</p>
-        </article>
-      
-        <article>
-          <div style="position: relative; width: 100%; aspect-ratio: 4 / 5; background: #F7F5F1; overflow: hidden;">
-            <div style="width:100%;height:100%;min-height:inherit;display:flex;align-items:center;justify-content:center;background:#F0EBE4;color:#9A938C;font-size:13px;letter-spacing:.02em;">Creator content, 4:5</div>
-          </div>
-          <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-top: 16px;">
-            <h3 style="margin: 0; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 700; font-size: clamp(1.05rem,1.3vw,1.25rem);">Rania the Label</h3>
-            <span style="font-size: 13px; color: #6F6B66; white-space: nowrap;">2024</span>
-          </div>
-          <p style="margin: 6px 0 0; font-size: 14px; color: #6F6B66;">Creator program</p>
-          <p style="margin: 10px 0 0; font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-size: clamp(1.35rem,1.9vw,1.7rem); color: #A64E48;">61 creators, 9 retained</p>
-        </article>
-      
-    </div>
-  </div>
-</section>
+        </div>
 
-
-<section id="case" style="background: #F7F5F1; padding: clamp(88px,12vw,180px) 0 clamp(88px,12vw,180px);">
-  <div style="max-width: 1440px; margin: 0 auto; padding: 0 clamp(20px,4vw,48px);">
-    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: clamp(32px,4vw,56px);">
-      <h2 style="margin: 0; font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-weight: 400; font-size: clamp(2.1rem,5vw,4.1rem); line-height: 1; letter-spacing: .01em;">One campaign<br>in depth</h2>
-      <span style="font-size: 14px; color: #6F6B66;">Lumière Skin, “Second Skin” launch 2025</span>
-    </div>
-  </div>
-  <div style="width: 100%; height: clamp(240px,42vw,540px); background: #EFEAE3;">
-    <div style="width:100%;height:100%;min-height:inherit;display:flex;align-items:center;justify-content:center;background:#F0EBE4;color:#9A938C;font-size:13px;letter-spacing:.02em;">Campaign key visual, 3:2 full bleed</div>
-  </div>
-  <div style="max-width: 820px; margin: 0 auto; padding: clamp(40px,6vw,88px) clamp(20px,4vw,48px) 0;">
-    <div style="display: flex; flex-wrap: wrap; gap: 10px clamp(24px,4vw,56px); padding: 26px 0; border-bottom: 1px solid #E8E2DA;">
-      <span style="flex: 0 0 auto; min-width: 120px; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 700; font-size: 17px;">Problem</span>
-      <p style="margin: 0; flex: 1 1 min(360px,100%); font-size: 16px; line-height: 1.65; color: #2E2B28;">A cushion launch into a category with forty near identical claims. Paid was carrying everything, organic was a repost feed, and creator content read like a press release.</p>
-    </div>
-    <div style="display: flex; flex-wrap: wrap; gap: 10px clamp(24px,4vw,56px); padding: 26px 0; border-bottom: 1px solid #E8E2DA;">
-      <span style="flex: 0 0 auto; min-width: 120px; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 700; font-size: 17px;">Approach</span>
-      <p style="margin: 0; flex: 1 1 min(360px,100%); font-size: 16px; line-height: 1.65; color: #2E2B28;">Rebuilt the feed around one honest question: how does it look at hour eight? Cast eighteen creators on skin type and comment quality, briefed them to film their own eight-hour test, then put paid only behind the three cuts that already held watch time.</p>
-    </div>
-    <div style="display: flex; flex-wrap: wrap; gap: 10px clamp(24px,4vw,56px); padding: 26px 0;">
-      <span style="flex: 0 0 auto; min-width: 120px; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 700; font-size: 17px;">Result</span>
-      <p style="margin: 0; flex: 1 1 min(360px,100%); font-size: 16px; line-height: 1.65; color: #2E2B28;">Launch stock cleared in nine weeks against a sixteen-week plan, with creator content outperforming studio assets on every paid placement it was tested against.</p>
-    </div>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(150px,100%),1fr)); gap: 32px; padding-top: clamp(32px,4vw,56px);">
-      <div><div style="font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-size: clamp(2.2rem,3.9vw,3.1rem); line-height: 1; color: #A64E48;">4.1×</div><div style="margin-top: 10px; font-size: 14px; color: #6F6B66;">Blended ROAS</div></div>
-      <div><div style="font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-size: clamp(2.2rem,3.9vw,3.1rem); line-height: 1; color: #A64E48;">9 wks</div><div style="margin-top: 10px; font-size: 14px; color: #6F6B66;">Launch stock sell-through</div></div>
-      <div><div style="font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-size: clamp(2.2rem,3.9vw,3.1rem); line-height: 1; color: #A64E48;">18</div><div style="margin-top: 10px; font-size: 14px; color: #6F6B66;">Creators cast, 3 retained</div></div>
-    </div>
-  </div>
-</section>
-
-
-<section style="padding: clamp(88px,12vw,180px) clamp(20px,4vw,48px);">
-  <div style="max-width: 1200px; margin: 0 auto;">
-    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: clamp(32px,4vw,56px);">
-      <h2 style="margin: 0; font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-weight: 400; font-size: clamp(1.7rem,3vw,2.4rem); line-height: 1; letter-spacing: .01em;">Brands &amp; creators</h2>
-      <span style="font-size: 14px; color: #6F6B66;">Selected, 2023 to 2026</span>
-    </div>
-    <p style="margin: 0; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 700; font-size: clamp(1.15rem,2vw,1.7rem); line-height: 1.6; color: #2E2B28;">eBright Skin · Omara · Sophia AlJufri · PT. Dekatama Centra · Invio · Pertamina</p>
-  </div>
-</section>
-
-<section id="results" style="position: relative; overflow: hidden; padding: clamp(88px,12vw,180px) clamp(20px,4vw,48px); background: #FFFFFF;">
-  <div style="position: absolute; inset: 0; background-image: url('../../public/assets/hero-wash.png'); background-size: 120% auto; background-position: 50% 60%; background-repeat: no-repeat; opacity: .45; pointer-events: none;"></div>
-  <div style="position: relative; max-width: 1200px; margin: 0 auto;">
-    <h2 style="margin: 0 0 clamp(40px,5vw,72px); font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-weight: 400; font-size: clamp(2.1rem,5vw,4.1rem); line-height: 1; letter-spacing: .01em;">Results</h2>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px,100%),1fr)); gap: clamp(32px,4vw,56px);">
-      <div><div style="font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-size: clamp(2.5rem,4.6vw,3.7rem); line-height: 1; color: #A64E48;">3.6×</div><div style="margin-top: 12px; font-size: 14px; line-height: 1.5; color: #6F6B66; max-width: 22ch;">Median ROAS across nine paid social accounts</div></div>
-      <div><div style="font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-size: clamp(2.5rem,4.6vw,3.7rem); line-height: 1; color: #A64E48;">240+</div><div style="margin-top: 12px; font-size: 14px; line-height: 1.5; color: #6F6B66; max-width: 22ch;">Creator collaborations briefed and shipped</div></div>
-      <div><div style="font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-size: clamp(2.5rem,4.6vw,3.7rem); line-height: 1; color: #A64E48;">18M</div><div style="margin-top: 12px; font-size: 14px; line-height: 1.5; color: #6F6B66; max-width: 22ch;">Organic views produced in 2025 alone</div></div>
-      <div><div style="font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-size: clamp(2.5rem,4.6vw,3.7rem); line-height: 1; color: #A64E48;">3 yrs</div><div style="margin-top: 12px; font-size: 14px; line-height: 1.5; color: #6F6B66; max-width: 22ch;">Inside Indonesian beauty and lifestyle brands</div></div>
-    </div>
-  </div>
-</section>
-
-<section style="padding: clamp(88px,12vw,180px) clamp(20px,4vw,48px);">
-  <div style="max-width: 900px; margin: 0 auto;">
-    <blockquote style="margin: 0; font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-weight: 400; font-size: clamp(1.5rem,3.2vw,2.5rem); line-height: 1.32; color: #2E2B28;">She is the first person we've worked with who cut the creator list down instead of padding it. The month after she took over, our comments stopped being about price.</blockquote>
-    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-top: clamp(28px,3vw,44px); padding-top: 20px; border-top: 1px solid #E8E2DA;">
-      <span style="font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 700; font-size: 16px;">Amira Wijaya</span>
-      <span style="font-size: 14px; color: #6F6B66;">Brand Lead, Lumière Skin</span>
-    </div>
-  </div>
-</section>
-
-<footer id="contact" style="background: #6B4A3A; color: #FAF8F5; padding: clamp(88px,12vw,168px) clamp(20px,4vw,48px) clamp(28px,3vw,44px);">
-  <div style="max-width: 1200px; margin: 0 auto;">
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px,100%),1fr)); gap: clamp(36px,5vw,72px); align-items: start;">
-      <div>
-        <h2 style="margin: 0; font-family: 'Tangerine', 'Bodoni Moda', Didot, serif; font-weight: 400; font-size: clamp(2.1rem,5vw,3.6rem); line-height: 1.02; letter-spacing: .01em; color: #FAF8F5;">Work<br>together</h2>
-        <p style="margin: clamp(20px,2.5vw,32px) 0 0; max-width: 40ch; font-size: 16px; line-height: 1.65; color: rgba(250,248,245,.78);">Tell me the brand, the quarter and the budget shape. I'll tell you honestly whether social, creators or paid is the thing to fix first.</p>
-        <a href="mailto:hello@laylakarin.com" style="display: inline-flex; align-items: center; min-height: 44px; margin-top: clamp(24px,3vw,36px); padding: 13px 28px; border-radius: 999px; background: #FAF8F5; color: #2E2B28; font-size: 15px; font-weight: 500;" style-hover="background: #FFFFFF; color: #2E2B28;">Send the brief</a>
+        <div
+          style="
+            flex: 1 1 min(280px, 100%);
+            align-self: flex-end;
+            display: flex;
+            justify-content: flex-end;
+            margin-bottom: calc(-1 * clamp(26px, 5vw, 72px));
+            animation: settleIn 900ms ease-out both;
+            min-width: 0;
+          "
+        >
+          <img
+            src="../../public/assets/karin-portrait.png"
+            alt="Layla Roseanne Karin, social media and KOL specialist"
+            style="
+              width: clamp(200px, 44vw, 470px);
+              height: auto;
+              display: block;
+              filter: saturate(0.96);
+            "
+          />
+        </div>
       </div>
-      <div style="display: flex; flex-direction: column; gap: 0;">
-        <a href="mailto:hello@laylakarin.com" style="display: flex; align-items: baseline; justify-content: space-between; gap: 20px; padding: 16px 0; border-bottom: 1px solid rgba(250,248,245,.18); color: #FAF8F5; font-size: 15px;" style-hover="color: #FAD9DD;"><span style="color: rgba(250,248,245,.6); font-size: 13px;">Email</span><span>hello@laylakarin.com</span></a>
-        <a href="https://wa.me/6281234567890" style="display: flex; align-items: baseline; justify-content: space-between; gap: 20px; padding: 16px 0; border-bottom: 1px solid rgba(250,248,245,.18); color: #FAF8F5; font-size: 15px;" style-hover="color: #FAD9DD;"><span style="color: rgba(250,248,245,.6); font-size: 13px;">WhatsApp</span><span>+62 812 3456 7890</span></a>
+    </section>
 
-        <a href="https://linkedin.com/" style="display: flex; align-items: baseline; justify-content: space-between; gap: 20px; padding: 16px 0; border-bottom: 1px solid rgba(250,248,245,.18); color: #FAF8F5; font-size: 15px;" style-hover="color: #FAD9DD;"><span style="color: rgba(250,248,245,.6); font-size: 13px;">LinkedIn</span><span>Layla R. Karin</span></a>
-        <p style="margin: 22px 0 0; font-size: 13px; line-height: 1.6; color: rgba(250,248,245,.6);">Based in Bandung. Working with brands across Indonesia. Replies within two working days.</p>
+    <section style="padding: clamp(88px, 12vw, 180px) clamp(20px, 4vw, 48px)">
+      <div
+        style="
+          max-width: 1200px;
+          margin: 0 auto;
+          display: grid;
+          grid-template-columns: repeat(
+            auto-fit,
+            minmax(min(300px, 100%), 1fr)
+          );
+          gap: clamp(32px, 5vw, 88px);
+          align-items: start;
+        "
+      >
+        <p
+          style="
+            grid-column: span 1;
+            margin: 0;
+            max-width: 52ch;
+            font-size: clamp(1.05rem, 1.4vw, 1.35rem);
+            line-height: 1.62;
+            color: #2e2b28;
+          "
+        >
+          I've spent the last few years inside Indonesian beauty and lifestyle
+          brands, mostly in the messy middle, the part where a content calendar
+          has to survive real production, and a creator list has to survive real
+          budgets. I run social as a system: voice, format, cadence. Then I cast
+          the creators who can carry it and buy the media that makes it land.
+        </p>
+        <div style="display: flex; flex-direction: column; gap: 0">
+          <div
+            style="
+              display: flex;
+              align-items: baseline;
+              justify-content: space-between;
+              gap: 24px;
+              padding: 18px 0;
+              border-bottom: 1px solid #e8e2da;
+            "
+          >
+            <span style="font-size: 14px; color: #6f6b66">Years active</span
+            ><span
+              style="
+                font-family: &quot;Bodoni Moda&quot;, Didot, Georgia, serif;
+                font-weight: 700;
+                font-size: 18px;
+              "
+              >2023 to present</span
+            >
+          </div>
+          <div
+            style="
+              display: flex;
+              align-items: baseline;
+              justify-content: space-between;
+              gap: 24px;
+              padding: 18px 0;
+              border-bottom: 1px solid #e8e2da;
+            "
+          >
+            <span style="font-size: 14px; color: #6f6b66">Based in</span
+            ><span
+              style="
+                font-family: &quot;Bodoni Moda&quot;, Didot, Georgia, serif;
+                font-weight: 700;
+                font-size: 18px;
+              "
+              >Bandung, Indonesia</span
+            >
+          </div>
+          <div
+            style="
+              display: flex;
+              align-items: baseline;
+              justify-content: space-between;
+              gap: 24px;
+              padding: 18px 0;
+              border-bottom: 1px solid #e8e2da;
+            "
+          >
+            <span style="font-size: 14px; color: #6f6b66">Verticals</span
+            ><span
+              style="
+                font-family: &quot;Bodoni Moda&quot;, Didot, Georgia, serif;
+                font-weight: 700;
+                font-size: 18px;
+              "
+              >Beauty and Fashion</span
+            >
+          </div>
+          <div
+            style="display: flex; flex-wrap: wrap; gap: 8px; padding-top: 20px"
+          >
+            <span
+              style="
+                background: #fad9dd;
+                color: #2e2b28;
+                font-size: 13px;
+                padding: 5px 13px;
+                border-radius: 999px;
+              "
+              >Beauty</span
+            >
+            <span
+              style="
+                background: #fad9dd;
+                color: #2e2b28;
+                font-size: 13px;
+                padding: 5px 13px;
+                border-radius: 999px;
+              "
+              >Fashion</span
+            >
+          </div>
+        </div>
       </div>
-    </div>
-    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-top: clamp(56px,8vw,120px); padding-top: 22px; border-top: 1px solid rgba(250,248,245,.18); font-family: 'Tangerine', 'Bodoni Moda', Didot, serif;">
-      <span style="font-size: clamp(1.4rem,2.8vw,2.2rem); letter-spacing: .01em; color: #FAF8F5;">Layla Roseanne Karin</span>
-      <span style="font-size: clamp(1.4rem,2.8vw,2.2rem); letter-spacing: .04em; color: rgba(250,248,245,.72);">Portfolio</span>
-    </div>
-  </div>
-</footer>
-</body>
+    </section>
+
+    <section
+      id="practices"
+      style="
+        background: #f7f5f1;
+        padding: clamp(88px, 12vw, 180px) clamp(20px, 4vw, 48px);
+      "
+    >
+      <div style="max-width: 1200px; margin: 0 auto">
+        <div
+          style="
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin-bottom: clamp(40px, 6vw, 80px);
+          "
+        >
+          <h2
+            style="
+              margin: 0;
+              font-family:
+                &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+              font-weight: 400;
+              font-size: clamp(2.1rem, 5vw, 4.1rem);
+              line-height: 1;
+              letter-spacing: 0.01em;
+            "
+          >
+            Three practices
+          </h2>
+          <span style="font-size: 14px; color: #6f6b66"
+            >One team of one, three ways in</span
+          >
+        </div>
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(
+              auto-fit,
+              minmax(min(260px, 100%), 1fr)
+            );
+            gap: clamp(36px, 5vw, 72px);
+          "
+        >
+          <div>
+            <h3
+              style="
+                margin: 0 0 14px;
+                font-family: &quot;Bodoni Moda&quot;, Didot, Georgia, serif;
+                font-weight: 700;
+                font-size: clamp(1.2rem, 1.6vw, 1.5rem);
+              "
+            >
+              Social Media
+            </h3>
+            <p
+              style="
+                margin: 0 0 22px;
+                font-size: 15px;
+                line-height: 1.65;
+                color: #6f6b66;
+                max-width: 34ch;
+              "
+            >
+              Voice, format and cadence written once, then run weekly without
+              drift.
+            </p>
+            <ul
+              style="
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                flex-direction: column;
+                gap: 9px;
+                font-size: 14px;
+                color: #2e2b28;
+              "
+            >
+              <li>Channel strategy &amp; content pillars</li>
+              <li>Monthly calendar &amp; production brief</li>
+              <li>Community &amp; comment governance</li>
+              <li>Monthly performance read</li>
+            </ul>
+          </div>
+          <div>
+            <h3
+              style="
+                margin: 0 0 14px;
+                font-family: &quot;Bodoni Moda&quot;, Didot, Georgia, serif;
+                font-weight: 700;
+                font-size: clamp(1.2rem, 1.6vw, 1.5rem);
+              "
+            >
+              KOL &amp; Creators
+            </h3>
+            <p
+              style="
+                margin: 0 0 22px;
+                font-size: 15px;
+                line-height: 1.65;
+                color: #6f6b66;
+                max-width: 34ch;
+              "
+            >
+              Casting on fit and comment quality, not follower count. Briefs
+              creators actually enjoy.
+            </p>
+            <ul
+              style="
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                flex-direction: column;
+                gap: 9px;
+                font-size: 14px;
+                color: #2e2b28;
+              "
+            >
+              <li>Creator sourcing &amp; vetting</li>
+              <li>Rate negotiation &amp; contracting</li>
+              <li>Brief writing &amp; content review</li>
+              <li>Whitelisting &amp; usage rights</li>
+            </ul>
+          </div>
+          <div>
+            <h3
+              style="
+                margin: 0 0 14px;
+                font-family: &quot;Bodoni Moda&quot;, Didot, Georgia, serif;
+                font-weight: 700;
+                font-size: clamp(1.2rem, 1.6vw, 1.5rem);
+              "
+            >
+              Digital Marketing
+            </h3>
+            <p
+              style="
+                margin: 0 0 22px;
+                font-size: 15px;
+                line-height: 1.65;
+                color: #6f6b66;
+                max-width: 34ch;
+              "
+            >
+              The paid layer that carries what already works organically.
+              Nothing else.
+            </p>
+            <ul
+              style="
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                flex-direction: column;
+                gap: 9px;
+                font-size: 14px;
+                color: #2e2b28;
+              "
+            >
+              <li>Meta &amp; TikTok campaign build</li>
+              <li>Creative testing framework</li>
+              <li>Funnel &amp; landing page review</li>
+              <li>Weekly spend &amp; ROAS reporting</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="work"
+      style="padding: clamp(88px, 12vw, 180px) clamp(20px, 4vw, 48px)"
+    >
+      <div style="max-width: 1440px; margin: 0 auto">
+        <div
+          style="
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin-bottom: clamp(36px, 5vw, 64px);
+          "
+        >
+          <h2
+            style="
+              margin: 0;
+              font-family:
+                &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+              font-weight: 400;
+              font-size: clamp(2.1rem, 5vw, 4.1rem);
+              line-height: 1;
+              letter-spacing: 0.01em;
+            "
+          >
+            Selected work
+          </h2>
+          <span style="font-size: 14px; color: #6f6b66"
+            >Three selected campaigns, 2024 to 2026</span
+          >
+        </div>
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(
+              auto-fit,
+              minmax(min(300px, 100%), 1fr)
+            );
+            gap: clamp(28px, 3.5vw, 56px) clamp(24px, 3vw, 44px);
+          "
+        >
+          <article>
+            <div
+              style="
+                position: relative;
+                width: 100%;
+                aspect-ratio: 4 / 5;
+                background: #f7f5f1;
+                overflow: hidden;
+              "
+            >
+              <div
+                style="
+                  width: 100%;
+                  height: 100%;
+                  min-height: inherit;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  background: #f0ebe4;
+                  color: #9a938c;
+                  font-size: 13px;
+                  letter-spacing: 0.02em;
+                "
+              >
+                Campaign still, 4:5
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: baseline;
+                justify-content: space-between;
+                gap: 16px;
+                margin-top: 16px;
+              "
+            >
+              <h3
+                style="
+                  margin: 0;
+                  font-family: &quot;Bodoni Moda&quot;, Didot, Georgia, serif;
+                  font-weight: 700;
+                  font-size: clamp(1.05rem, 1.3vw, 1.25rem);
+                "
+              >
+                eBright Skin
+              </h3>
+              <span style="font-size: 13px; color: #6f6b66; white-space: nowrap"
+                >2025</span
+              >
+            </div>
+            <p style="margin: 6px 0 0; font-size: 14px; color: #6f6b66">
+              Social system and KOL casting
+            </p>
+            <p
+              style="
+                margin: 10px 0 0;
+                font-family:
+                  &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+                font-size: clamp(1.35rem, 1.9vw, 1.7rem);
+                color: #a64e48;
+              "
+            >
+              4.1× ROAS
+            </p>
+          </article>
+
+          <article>
+            <div
+              style="
+                position: relative;
+                width: 100%;
+                aspect-ratio: 4 / 5;
+                background: #f7f5f1;
+                overflow: hidden;
+              "
+            >
+              <div
+                style="
+                  width: 100%;
+                  height: 100%;
+                  min-height: inherit;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  background: #f0ebe4;
+                  color: #9a938c;
+                  font-size: 13px;
+                  letter-spacing: 0.02em;
+                "
+              >
+                Campaign still, 4:5
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: baseline;
+                justify-content: space-between;
+                gap: 16px;
+                margin-top: 16px;
+              "
+            >
+              <h3
+                style="
+                  margin: 0;
+                  font-family: &quot;Bodoni Moda&quot;, Didot, Georgia, serif;
+                  font-weight: 700;
+                  font-size: clamp(1.05rem, 1.3vw, 1.25rem);
+                "
+              >
+                Omara
+              </h3>
+              <span style="font-size: 13px; color: #6f6b66; white-space: nowrap"
+                >2025</span
+              >
+            </div>
+            <p style="margin: 6px 0 0; font-size: 14px; color: #6f6b66">
+              Launch content and paid
+            </p>
+            <p
+              style="
+                margin: 10px 0 0;
+                font-family:
+                  &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+                font-size: clamp(1.35rem, 1.9vw, 1.7rem);
+                color: #a64e48;
+              "
+            >
+              3.4× ROAS in month one
+            </p>
+          </article>
+
+          <article>
+            <div
+              style="
+                position: relative;
+                width: 100%;
+                aspect-ratio: 4 / 5;
+                background: #f7f5f1;
+                overflow: hidden;
+              "
+            >
+              <div
+                style="
+                  width: 100%;
+                  height: 100%;
+                  min-height: inherit;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  background: #f0ebe4;
+                  color: #9a938c;
+                  font-size: 13px;
+                  letter-spacing: 0.02em;
+                "
+              >
+                Creator content, 4:5
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                align-items: baseline;
+                justify-content: space-between;
+                gap: 16px;
+                margin-top: 16px;
+              "
+            >
+              <h3
+                style="
+                  margin: 0;
+                  font-family: &quot;Bodoni Moda&quot;, Didot, Georgia, serif;
+                  font-weight: 700;
+                  font-size: clamp(1.05rem, 1.3vw, 1.25rem);
+                "
+              >
+                PT Pertamina Patra Niaga
+              </h3>
+              <span style="font-size: 13px; color: #6f6b66; white-space: nowrap"
+                >2024</span
+              >
+            </div>
+            <p style="margin: 6px 0 0; font-size: 14px; color: #6f6b66">
+              Creator program
+            </p>
+            <p
+              style="
+                margin: 10px 0 0;
+                font-family:
+                  &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+                font-size: clamp(1.35rem, 1.9vw, 1.7rem);
+                color: #a64e48;
+              "
+            >
+              61 creators, 9 retained
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="case"
+      style="
+        background: #f7f5f1;
+        padding: clamp(88px, 12vw, 180px) 0 clamp(88px, 12vw, 180px);
+      "
+    >
+      <div
+        style="
+          max-width: 1440px;
+          margin: 0 auto;
+          padding: 0 clamp(20px, 4vw, 48px);
+        "
+      >
+        <div
+          style="
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin-bottom: clamp(32px, 4vw, 56px);
+          "
+        >
+          <h2
+            style="
+              margin: 0;
+              font-family:
+                &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+              font-weight: 400;
+              font-size: clamp(2.1rem, 5vw, 4.1rem);
+              line-height: 1;
+              letter-spacing: 0.01em;
+            "
+          >
+            One campaign<br />in depth
+          </h2>
+          <span style="font-size: 14px; color: #6f6b66"
+            >eBright Skin, “Second Skin” launch 2025</span
+          >
+        </div>
+      </div>
+      <div
+        style="
+          width: 100%;
+          height: clamp(240px, 42vw, 540px);
+          background: #efeae3;
+        "
+      >
+        <div
+          style="
+            width: 100%;
+            height: 100%;
+            min-height: inherit;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f0ebe4;
+            color: #9a938c;
+            font-size: 13px;
+            letter-spacing: 0.02em;
+          "
+        >
+          Campaign key visual, 3:2 full bleed
+        </div>
+      </div>
+      <div
+        style="
+          max-width: 820px;
+          margin: 0 auto;
+          padding: clamp(40px, 6vw, 88px) clamp(20px, 4vw, 48px) 0;
+        "
+      >
+        <div
+          style="
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px clamp(24px, 4vw, 56px);
+            padding: 26px 0;
+            border-bottom: 1px solid #e8e2da;
+          "
+        >
+          <span
+            style="
+              flex: 0 0 auto;
+              min-width: 120px;
+              font-family: &quot;Bodoni Moda&quot;, Didot, Georgia, serif;
+              font-weight: 700;
+              font-size: 17px;
+            "
+            >Problem</span
+          >
+          <p
+            style="
+              margin: 0;
+              flex: 1 1 min(360px, 100%);
+              font-size: 16px;
+              line-height: 1.65;
+              color: #2e2b28;
+            "
+          >
+            A cushion launch into a category with forty near identical claims.
+            Paid was carrying everything, organic was a repost feed, and creator
+            content read like a press release.
+          </p>
+        </div>
+        <div
+          style="
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px clamp(24px, 4vw, 56px);
+            padding: 26px 0;
+            border-bottom: 1px solid #e8e2da;
+          "
+        >
+          <span
+            style="
+              flex: 0 0 auto;
+              min-width: 120px;
+              font-family: &quot;Bodoni Moda&quot;, Didot, Georgia, serif;
+              font-weight: 700;
+              font-size: 17px;
+            "
+            >Approach</span
+          >
+          <p
+            style="
+              margin: 0;
+              flex: 1 1 min(360px, 100%);
+              font-size: 16px;
+              line-height: 1.65;
+              color: #2e2b28;
+            "
+          >
+            Rebuilt the feed around one honest question: how does it look at
+            hour eight? Cast eighteen creators on skin type and comment quality,
+            briefed them to film their own eight-hour test, then put paid only
+            behind the three cuts that already held watch time.
+          </p>
+        </div>
+        <div
+          style="
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px clamp(24px, 4vw, 56px);
+            padding: 26px 0;
+          "
+        >
+          <span
+            style="
+              flex: 0 0 auto;
+              min-width: 120px;
+              font-family: &quot;Bodoni Moda&quot;, Didot, Georgia, serif;
+              font-weight: 700;
+              font-size: 17px;
+            "
+            >Result</span
+          >
+          <p
+            style="
+              margin: 0;
+              flex: 1 1 min(360px, 100%);
+              font-size: 16px;
+              line-height: 1.65;
+              color: #2e2b28;
+            "
+          >
+            Launch stock cleared in nine weeks against a sixteen-week plan, with
+            creator content outperforming studio assets on every paid placement
+            it was tested against.
+          </p>
+        </div>
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(
+              auto-fit,
+              minmax(min(150px, 100%), 1fr)
+            );
+            gap: 32px;
+            padding-top: clamp(32px, 4vw, 56px);
+          "
+        >
+          <div>
+            <div
+              style="
+                font-family:
+                  &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+                font-size: clamp(2.2rem, 3.9vw, 3.1rem);
+                line-height: 1;
+                color: #a64e48;
+              "
+            >
+              4.1×
+            </div>
+            <div style="margin-top: 10px; font-size: 14px; color: #6f6b66">
+              Blended ROAS
+            </div>
+          </div>
+          <div>
+            <div
+              style="
+                font-family:
+                  &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+                font-size: clamp(2.2rem, 3.9vw, 3.1rem);
+                line-height: 1;
+                color: #a64e48;
+              "
+            >
+              9 wks
+            </div>
+            <div style="margin-top: 10px; font-size: 14px; color: #6f6b66">
+              Launch stock sell-through
+            </div>
+          </div>
+          <div>
+            <div
+              style="
+                font-family:
+                  &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+                font-size: clamp(2.2rem, 3.9vw, 3.1rem);
+                line-height: 1;
+                color: #a64e48;
+              "
+            >
+              18
+            </div>
+            <div style="margin-top: 10px; font-size: 14px; color: #6f6b66">
+              Creators cast, 3 retained
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding: clamp(88px, 12vw, 180px) clamp(20px, 4vw, 48px)">
+      <div style="max-width: 1200px; margin: 0 auto">
+        <div
+          style="
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin-bottom: clamp(32px, 4vw, 56px);
+          "
+        >
+          <h2
+            style="
+              margin: 0;
+              font-family:
+                &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+              font-weight: 400;
+              font-size: clamp(1.7rem, 3vw, 2.4rem);
+              line-height: 1;
+              letter-spacing: 0.01em;
+            "
+          >
+            Brands &amp; creators
+          </h2>
+          <span style="font-size: 14px; color: #6f6b66"
+            >Selected, 2023 to 2026</span
+          >
+        </div>
+        <p
+          style="
+            margin: 0;
+            font-family: &quot;Bodoni Moda&quot;, Didot, Georgia, serif;
+            font-weight: 700;
+            font-size: clamp(1.15rem, 2vw, 1.7rem);
+            line-height: 1.6;
+            color: #2e2b28;
+          "
+        >
+          eBright Skin · Omara · Sophia AlJufri · PT. Dekatama Centra · Invio ·
+          Pertamina
+        </p>
+      </div>
+    </section>
+
+    <section
+      id="results"
+      style="
+        position: relative;
+        overflow: hidden;
+        padding: clamp(88px, 12vw, 180px) clamp(20px, 4vw, 48px);
+        background: #ffffff;
+      "
+    >
+      <div
+        style="
+          position: absolute;
+          inset: 0;
+          background-image: url(&quot;../../public/assets/hero-wash.png&quot;);
+          background-size: 120% auto;
+          background-position: 50% 60%;
+          background-repeat: no-repeat;
+          opacity: 0.45;
+          pointer-events: none;
+        "
+      ></div>
+      <div style="position: relative; max-width: 1200px; margin: 0 auto">
+        <h2
+          style="
+            margin: 0 0 clamp(40px, 5vw, 72px);
+            font-family:
+              &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+            font-weight: 400;
+            font-size: clamp(2.1rem, 5vw, 4.1rem);
+            line-height: 1;
+            letter-spacing: 0.01em;
+          "
+        >
+          Results
+        </h2>
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(
+              auto-fit,
+              minmax(min(180px, 100%), 1fr)
+            );
+            gap: clamp(32px, 4vw, 56px);
+          "
+        >
+          <div>
+            <div
+              style="
+                font-family:
+                  &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+                font-size: clamp(2.5rem, 4.6vw, 3.7rem);
+                line-height: 1;
+                color: #a64e48;
+              "
+            >
+              3.6×
+            </div>
+            <div
+              style="
+                margin-top: 12px;
+                font-size: 14px;
+                line-height: 1.5;
+                color: #6f6b66;
+                max-width: 22ch;
+              "
+            >
+              Median ROAS across nine paid social accounts
+            </div>
+          </div>
+          <div>
+            <div
+              style="
+                font-family:
+                  &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+                font-size: clamp(2.5rem, 4.6vw, 3.7rem);
+                line-height: 1;
+                color: #a64e48;
+              "
+            >
+              240+
+            </div>
+            <div
+              style="
+                margin-top: 12px;
+                font-size: 14px;
+                line-height: 1.5;
+                color: #6f6b66;
+                max-width: 22ch;
+              "
+            >
+              Creator collaborations briefed and shipped
+            </div>
+          </div>
+          <div>
+            <div
+              style="
+                font-family:
+                  &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+                font-size: clamp(2.5rem, 4.6vw, 3.7rem);
+                line-height: 1;
+                color: #a64e48;
+              "
+            >
+              18M
+            </div>
+            <div
+              style="
+                margin-top: 12px;
+                font-size: 14px;
+                line-height: 1.5;
+                color: #6f6b66;
+                max-width: 22ch;
+              "
+            >
+              Organic views produced in 2025 alone
+            </div>
+          </div>
+          <div>
+            <div
+              style="
+                font-family:
+                  &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+                font-size: clamp(2.5rem, 4.6vw, 3.7rem);
+                line-height: 1;
+                color: #a64e48;
+              "
+            >
+              3 yrs
+            </div>
+            <div
+              style="
+                margin-top: 12px;
+                font-size: 14px;
+                line-height: 1.5;
+                color: #6f6b66;
+                max-width: 22ch;
+              "
+            >
+              Inside Indonesian beauty and lifestyle brands
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding: clamp(88px, 12vw, 180px) clamp(20px, 4vw, 48px)">
+      <div style="max-width: 900px; margin: 0 auto">
+        <blockquote
+          style="
+            margin: 0;
+            font-family:
+              &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+            font-weight: 400;
+            font-size: clamp(1.5rem, 3.2vw, 2.5rem);
+            line-height: 1.32;
+            color: #2e2b28;
+          "
+        >
+          She is the first person we've worked with who cut the creator list
+          down instead of padding it. The month after she took over, our
+          comments stopped being about price.
+        </blockquote>
+        <div
+          style="
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
+            margin-top: clamp(28px, 3vw, 44px);
+            padding-top: 20px;
+            border-top: 1px solid #e8e2da;
+          "
+        >
+          <span
+            style="
+              font-family: &quot;Bodoni Moda&quot;, Didot, Georgia, serif;
+              font-weight: 700;
+              font-size: 16px;
+            "
+            >Amira Wijaya</span
+          >
+          <span style="font-size: 14px; color: #6f6b66"
+            >Brand Lead, eBright Skin</span
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer
+      id="contact"
+      style="
+        background: #6b4a3a;
+        color: #faf8f5;
+        padding: clamp(88px, 12vw, 168px) clamp(20px, 4vw, 48px)
+          clamp(28px, 3vw, 44px);
+      "
+    >
+      <div style="max-width: 1200px; margin: 0 auto">
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(
+              auto-fit,
+              minmax(min(280px, 100%), 1fr)
+            );
+            gap: clamp(36px, 5vw, 72px);
+            align-items: start;
+          "
+        >
+          <div>
+            <h2
+              style="
+                margin: 0;
+                font-family:
+                  &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+                font-weight: 400;
+                font-size: clamp(2.1rem, 5vw, 3.6rem);
+                line-height: 1.02;
+                letter-spacing: 0.01em;
+                color: #faf8f5;
+              "
+            >
+              Work<br />together
+            </h2>
+            <p
+              style="
+                margin: clamp(20px, 2.5vw, 32px) 0 0;
+                max-width: 40ch;
+                font-size: 16px;
+                line-height: 1.65;
+                color: rgba(250, 248, 245, 0.78);
+              "
+            >
+              Tell me the brand, the quarter and the budget shape. I'll tell you
+              honestly whether social, creators or paid is the thing to fix
+              first.
+            </p>
+            <a
+              href="mailto:hello@laylakarin.com"
+              style="
+                display: inline-flex;
+                align-items: center;
+                min-height: 44px;
+                margin-top: clamp(24px, 3vw, 36px);
+                padding: 13px 28px;
+                border-radius: 999px;
+                background: #faf8f5;
+                color: #2e2b28;
+                font-size: 15px;
+                font-weight: 500;
+              "
+              style-hover="background: #FFFFFF; color: #2E2B28;"
+              >Send the brief</a
+            >
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 0">
+            <a
+              href="mailto:hello@laylakarin.com"
+              style="
+                display: flex;
+                align-items: baseline;
+                justify-content: space-between;
+                gap: 20px;
+                padding: 16px 0;
+                border-bottom: 1px solid rgba(250, 248, 245, 0.18);
+                color: #faf8f5;
+                font-size: 15px;
+              "
+              style-hover="color: #FAD9DD;"
+              ><span style="color: rgba(250, 248, 245, 0.6); font-size: 13px"
+                >Email</span
+              ><span>hello@laylakarin.com</span></a
+            >
+            <a
+              href="https://wa.me/6281234567890"
+              style="
+                display: flex;
+                align-items: baseline;
+                justify-content: space-between;
+                gap: 20px;
+                padding: 16px 0;
+                border-bottom: 1px solid rgba(250, 248, 245, 0.18);
+                color: #faf8f5;
+                font-size: 15px;
+              "
+              style-hover="color: #FAD9DD;"
+              ><span style="color: rgba(250, 248, 245, 0.6); font-size: 13px"
+                >WhatsApp</span
+              ><span>+62 812 3456 7890</span></a
+            >
+
+            <a
+              href="https://linkedin.com/"
+              style="
+                display: flex;
+                align-items: baseline;
+                justify-content: space-between;
+                gap: 20px;
+                padding: 16px 0;
+                border-bottom: 1px solid rgba(250, 248, 245, 0.18);
+                color: #faf8f5;
+                font-size: 15px;
+              "
+              style-hover="color: #FAD9DD;"
+              ><span style="color: rgba(250, 248, 245, 0.6); font-size: 13px"
+                >LinkedIn</span
+              ><span>Layla R. Karin</span></a
+            >
+            <p
+              style="
+                margin: 22px 0 0;
+                font-size: 13px;
+                line-height: 1.6;
+                color: rgba(250, 248, 245, 0.6);
+              "
+            >
+              Based in Bandung. Working with brands across Indonesia. Replies
+              within two working days.
+            </p>
+          </div>
+        </div>
+        <div
+          style="
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: clamp(56px, 8vw, 120px);
+            padding-top: 22px;
+            border-top: 1px solid rgba(250, 248, 245, 0.18);
+            font-family:
+              &quot;Tangerine&quot;, &quot;Bodoni Moda&quot;, Didot, serif;
+          "
+        >
+          <span
+            style="
+              font-size: clamp(1.4rem, 2.8vw, 2.2rem);
+              letter-spacing: 0.01em;
+              color: #faf8f5;
+            "
+            >Layla Roseanne Karin</span
+          >
+          <span
+            style="
+              font-size: clamp(1.4rem, 2.8vw, 2.2rem);
+              letter-spacing: 0.04em;
+              color: rgba(250, 248, 245, 0.72);
+            "
+            >Portfolio</span
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

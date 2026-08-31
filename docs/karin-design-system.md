@@ -1,4 +1,5 @@
 # Layla Roseanne Karin — Portfolio Site
+
 ## Design DNA, Design System & Web Direction
 
 > Source: `karin_portofolio.pdf` (1 page, A4 landscape cover) plus the client's calligraphic **K** mark and the **Tangerine** display typeface (Google Fonts, SIL Open Font License). The PDF supplies name, three role labels, one portrait and a visual language. All body copy, case studies and metrics below are structural placeholders and must be replaced with real content.
@@ -10,18 +11,21 @@
 ## 0. Extracted Design DNA
 
 **Composition**
+
 - Three role labels justified edge-to-edge across the top — the page's only structural device.
 - Subject centered, cropped hard by the bottom frame, no container, no drop shadow.
 - Wordmark pair sharing one baseline at ~80% height: name flush left, `PORTFOLIO` flush right.
 - ~60% of the canvas is empty. Whitespace is the layout, not the leftover.
 
 **Color** (sampled)
+
 - Base: pure white → warm off-white `#F7F5F1`
 - Soft blurred wash: blush `#FAD9DD` (center-left) → cream → sage `#D2E3C3` (right). No hard edges anywhere.
 - Photography carries all real saturation: sand `#CFAD90`, cocoa `#96674F`, rose `#B85E55`.
 - Text is warm gray `#6F6F6F` — never black. Contrast is intentionally low.
 
 **Typography**
+
 - Two registers: small **bold compact serif** for role labels; large **light high-contrast display serif** for name and `PORTFOLIO`.
 - Zero body copy. Zero sans in the source.
 - **Web override:** the display register is now the calligraphic Google Font **Tangerine**. Because the letterforms already carry the expression, display type is set in **sentence case with near-zero tracking**, not tracked caps. Tracking is no longer the expressive variable; the script is.
@@ -39,6 +43,7 @@
 **Where boldness is spent (one place only):** the hero — full-bleed wash, name at display scale with wide tracking, portrait cropped by the fold. Everything after it is deliberately quiet: white paper, black-ish text, unframed images.
 
 **Three rules that govern every decision**
+
 1. **The wash appears once.** Hero only, plus one faint echo in the contact block. Never on cards, never as decoration.
 2. **No containers.** No borders, no shadows, no rounded cards. Hierarchy comes from scale, space and alignment.
 3. **Photography is the only saturated element on the page.** If a section has no image, it is white and typographic.
@@ -54,43 +59,43 @@
 ```css
 :root {
   /* surfaces */
-  --paper:        #FFFFFF;  /* default page */
-  --paper-warm:   #F7F5F1;  /* alternating sections, image backdrops */
-  --paper-tint:   #FBF8F5;  /* input fields, subtle blocks */
+  --paper: #ffffff; /* default page */
+  --paper-warm: #f7f5f1; /* alternating sections, image backdrops */
+  --paper-tint: #fbf8f5; /* input fields, subtle blocks */
 
   /* ink */
-  --ink:          #2E2B28;  /* headings + body — 14.07:1 on white */
-  --ink-muted:    #6F6B66;  /* meta, captions, nav idle — 5.29:1 on white */
-  --ink-invert:   #FAF8F5;  /* text on cocoa */
+  --ink: #2e2b28; /* headings + body — 14.07:1 on white */
+  --ink-muted: #6f6b66; /* meta, captions, nav idle — 5.29:1 on white */
+  --ink-invert: #faf8f5; /* text on cocoa */
 
   /* wash (decorative only, never behind small text) */
-  --blush:        #FAD9DD;
-  --blush-deep:   #E9B9BF;
-  --sage:         #D2E3C3;
-  --sage-deep:    #B4CBA0;
+  --blush: #fad9dd;
+  --blush-deep: #e9b9bf;
+  --sage: #d2e3c3;
+  --sage-deep: #b4cba0;
 
   /* photographic neutrals */
-  --sand:         #CFAD90;  /* hairlines, dividers at 40% alpha */
-  --cocoa:        #6B4A3A;  /* primary button fill, footer — white on it = 7.88:1 */
+  --sand: #cfad90; /* hairlines, dividers at 40% alpha */
+  --cocoa: #6b4a3a; /* primary button fill, footer — white on it = 7.88:1 */
 
   /* single accent */
-  --rose:         #A64E48;  /* links, active nav, key metrics — 5.52:1 on white */
+  --rose: #a64e48; /* links, active nav, key metrics — 5.52:1 on white */
 
-  --line:         #E8E2DA;  /* the only permitted hairline */
+  --line: #e8e2da; /* the only permitted hairline */
 }
 ```
 
 **Semantic usage**
 
-| Token | Use | Never |
-|---|---|---|
-| `--paper` | default section background | — |
-| `--paper-warm` | every second section, image backdrops | large flat blocks below the fold |
-| `--ink` | all headings, all body text | as a "black" — it is warm grey-brown by design |
-| `--ink-muted` | captions, role meta, idle nav, form labels | on `--blush` (4.04:1, fails AA) |
-| `--blush` / `--sage` | hero wash, metric band, tag fills | card backgrounds, hover states, icons |
-| `--rose` | links, active nav underline, headline metric numbers | on `--blush` (4.21:1); as a fill |
-| `--cocoa` | primary button, footer surface | body text |
+| Token                | Use                                                  | Never                                          |
+| -------------------- | ---------------------------------------------------- | ---------------------------------------------- |
+| `--paper`            | default section background                           | —                                              |
+| `--paper-warm`       | every second section, image backdrops                | large flat blocks below the fold               |
+| `--ink`              | all headings, all body text                          | as a "black" — it is warm grey-brown by design |
+| `--ink-muted`        | captions, role meta, idle nav, form labels           | on `--blush` (4.04:1, fails AA)                |
+| `--blush` / `--sage` | hero wash, metric band, tag fills                    | card backgrounds, hover states, icons          |
+| `--rose`             | links, active nav underline, headline metric numbers | on `--blush` (4.21:1); as a fill               |
+| `--cocoa`            | primary button, footer surface                       | body text                                      |
 
 **The wash — one token, one job**
 
@@ -98,7 +103,7 @@
 --wash-hero:
   radial-gradient(58% 78% at 26% 46%, var(--blush) 0%, transparent 62%),
   radial-gradient(54% 74% at 82% 38%, var(--sage) 0%, transparent 64%),
-  linear-gradient(180deg, #FFFFFF 0%, var(--paper-warm) 100%);
+  linear-gradient(180deg, #ffffff 0%, var(--paper-warm) 100%);
 ```
 
 Apply to the hero container only. Contact block uses the same at `opacity: .45`.
@@ -107,17 +112,18 @@ Apply to the hero container only. Contact block uses the same at `opacity: .45`.
 
 Two families, both distinct, both faithful to the PDF's registers.
 
-| Role | Family | Weight | Case | Tracking | Line-height |
-|---|---|---|---|---|---|
-| Display (name, section titles, metrics, pull quote, footer wordmark) | **Tangerine** | 400 | Sentence case | `0.01em` | `1.02` |
-| Label (role triad, practice titles, brand list, table values) | **Bodoni Moda** | 700 | Title Case | `0.02em` | `1.2` |
-| Body / UI (paragraphs, nav, buttons, forms) | **Instrument Sans** | 400 / 500 | Sentence case | `0` | `1.65` |
+| Role                                                                 | Family              | Weight    | Case          | Tracking | Line-height |
+| -------------------------------------------------------------------- | ------------------- | --------- | ------------- | -------- | ----------- |
+| Display (name, section titles, metrics, pull quote, footer wordmark) | **Tangerine**       | 400       | Sentence case | `0.01em` | `1.02`      |
+| Label (role triad, practice titles, brand list, table values)        | **Bodoni Moda**     | 700       | Title Case    | `0.02em` | `1.2`       |
+| Body / UI (paragraphs, nav, buttons, forms)                          | **Instrument Sans** | 400 / 500 | Sentence case | `0`      | `1.65`      |
 
 Loaded via `next/font/google` (self-hosted at build, weight 400 only). The `opengraph-image.tsx` route reads its own copy at `public/fonts/Tangerine-Regular.ttf` directly, since `next/og` needs raw font bytes rather than a `next/font` handle.
 
 **Three families, and the reason.** Tangerine (Google Font, SIL Open Font License) carries the brand's script signature; Bodoni Moda holds the small-label register the PDF establishes (a script is unreadable at 13px); Instrument Sans carries all reading copy. Never add a fourth. Fallback for display: `'Tangerine', 'Bodoni Moda', Didot, serif`.
 
 **Display rules for the script face**
+
 - Never UPPERCASE, never tracked wider than `0.02em`. Its swashes collide.
 - Optically smaller than Bodoni at the same px, so every display step is set ~15% larger than the old scale.
 - Minimum display size 20px. Below that, use Bodoni Moda 700 instead.
@@ -126,17 +132,17 @@ Loaded via `next/font/google` (self-hosted at build, weight 400 only). The `open
 UI fallback: `'Instrument Sans', system-ui, sans-serif`. No licensed display upgrade needed — Tangerine (Google Font, open license) is the display voice.
 
 ```css
---fs-display-xl: clamp(3.4rem, 11vw, 9.4rem);     /* hero name */
---fs-display-l:  clamp(2.1rem, 5vw, 4.1rem);      /* section titles */
---fs-display-m:  clamp(1.5rem, 3.2vw, 2.5rem);    /* pull quote */
---fs-metric-l:   clamp(2.5rem, 4.6vw, 3.7rem);    /* results metrics */
---fs-metric-m:   clamp(2.2rem, 3.9vw, 3.1rem);    /* case-study metrics */
---fs-metric-s:   clamp(1.35rem, 1.9vw, 1.7rem);   /* work-tile metric */
---fs-title:      clamp(1.25rem, 1.6vw, 1.5rem);   /* pillar headings */
---fs-body-lg:    1.125rem;                        /* lead paragraph */
---fs-body:       1rem;
---fs-small:      0.875rem;                        /* captions, meta */
---fs-label:      0.8125rem;                       /* role triad */
+--fs-display-xl: clamp(3.4rem, 11vw, 9.4rem); /* hero name */
+--fs-display-l: clamp(2.1rem, 5vw, 4.1rem); /* section titles */
+--fs-display-m: clamp(1.5rem, 3.2vw, 2.5rem); /* pull quote */
+--fs-metric-l: clamp(2.5rem, 4.6vw, 3.7rem); /* results metrics */
+--fs-metric-m: clamp(2.2rem, 3.9vw, 3.1rem); /* case-study metrics */
+--fs-metric-s: clamp(1.35rem, 1.9vw, 1.7rem); /* work-tile metric */
+--fs-title: clamp(1.25rem, 1.6vw, 1.5rem); /* pillar headings */
+--fs-body-lg: 1.125rem; /* lead paragraph */
+--fs-body: 1rem;
+--fs-small: 0.875rem; /* captions, meta */
+--fs-label: 0.8125rem; /* role triad */
 ```
 
 Rules: measure `62ch` max for body, `48ch` for lead paragraphs. Never letterspace body copy, and never letterspace the script face.
@@ -146,12 +152,20 @@ Rules: measure `62ch` max for body, `48ch` for lead paragraphs. Never letterspac
 4px base, 8px rhythm.
 
 ```css
---s-1: 4px;   --s-2: 8px;   --s-3: 12px;  --s-4: 16px;
---s-5: 24px;  --s-6: 32px;  --s-7: 48px;  --s-8: 64px;
---s-9: 96px;  --s-10: 128px; --s-11: 192px;
+--s-1: 4px;
+--s-2: 8px;
+--s-3: 12px;
+--s-4: 16px;
+--s-5: 24px;
+--s-6: 32px;
+--s-7: 48px;
+--s-8: 64px;
+--s-9: 96px;
+--s-10: 128px;
+--s-11: 192px;
 
---section-y: clamp(88px, 12vw, 192px);   /* vertical section padding */
---gutter:    clamp(20px, 4vw, 48px);     /* page side margin */
+--section-y: clamp(88px, 12vw, 192px); /* vertical section padding */
+--gutter: clamp(20px, 4vw, 48px); /* page side margin */
 ```
 
 Whitespace is the brand asset — when in doubt, go one step up the scale, not down.
@@ -159,9 +173,9 @@ Whitespace is the brand asset — when in doubt, go one step up the scale, not d
 ### 2.4 Grid & containers
 
 ```css
---container-wide:  1440px;  /* hero, work grid, full spreads */
---container:       1200px;  /* default */
---container-text:  720px;   /* prose, case detail body */
+--container-wide: 1440px; /* hero, work grid, full spreads */
+--container: 1200px; /* default */
+--container-text: 720px; /* prose, case detail body */
 ```
 
 - Desktop 12 columns / 32px gutters. Tablet 6 / 24px. Mobile 4 / 16px.
@@ -172,12 +186,12 @@ Whitespace is the brand asset — when in doubt, go one step up the scale, not d
 ### 2.5 Radius, borders, effects
 
 ```css
---r-0:    0;       /* images, work tiles, section blocks — default */
---r-sm:   2px;     /* inputs */
---r-pill: 999px;   /* buttons and tags only */
+--r-0: 0; /* images, work tiles, section blocks — default */
+--r-sm: 2px; /* inputs */
+--r-pill: 999px; /* buttons and tags only */
 
---line-hairline: 1px solid var(--line);   /* footer + form dividers only */
---shadow-nav: 0 1px 0 rgba(46,43,40,.06); /* sticky nav after scroll — the only shadow */
+--line-hairline: 1px solid var(--line); /* footer + form dividers only */
+--shadow-nav: 0 1px 0 rgba(46, 43, 40, 0.06); /* sticky nav after scroll — the only shadow */
 ```
 
 No card shadows. No glass. No blur except the hero wash gradient itself.
@@ -186,11 +200,11 @@ No card shadows. No glass. No blur except the hero wash gradient itself.
 
 **Buttons**
 
-| Variant | Spec | States |
-|---|---|---|
-| Primary | `--cocoa` fill, `--ink-invert` text, `--r-pill`, `14px 28px`, Instrument Sans 500 | hover: lighten 6% + `translateY(-1px)`; active: `translateY(0)`; focus-visible: `2px solid --rose`, offset `3px` |
-| Secondary | transparent, `--ink` text, `1px solid --ink` at 18% alpha, `--r-pill` | hover: border to 100% alpha |
-| Text link | `--ink`, 1px underline in `--rose` scaling from `transform-origin: left` | hover: underline scales `0 → 1` over 240ms |
+| Variant   | Spec                                                                              | States                                                                                                           |
+| --------- | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Primary   | `--cocoa` fill, `--ink-invert` text, `--r-pill`, `14px 28px`, Instrument Sans 500 | hover: lighten 6% + `translateY(-1px)`; active: `translateY(0)`; focus-visible: `2px solid --rose`, offset `3px` |
+| Secondary | transparent, `--ink` text, `1px solid --ink` at 18% alpha, `--r-pill`             | hover: border to 100% alpha                                                                                      |
+| Text link | `--ink`, 1px underline in `--rose` scaling from `transform-origin: left`          | hover: underline scales `0 → 1` over 240ms                                                                       |
 
 Minimum target 44×44px. No arrows in button labels — the label states the action ("Send the brief", not "Get in touch →").
 
@@ -259,7 +273,7 @@ Deliberately excluded: skills bars, tool-logo grids, timeline résumés, blog te
 **1 — Hero** (100vh, min 640px)
 `--wash-hero` full bleed. Masthead triad pinned top. Name in `--fs-display-xl`, flush left, tracked `0.10em`, wrapping across three lines exactly as the PDF does. Cut-out portrait center-right, cropped by the bottom edge. One-line positioning statement in `--fs-body-lg` (max 48ch) sits on the shared baseline at right, mirroring the `PORTFOLIO` wordmark position. Primary CTA below the name. No scroll indicator.
 
-*Copy shape:* headline is her name — nothing else. The positioning line does the explaining: "I build social and creator programs for beauty and lifestyle brands in Indonesia."
+_Copy shape:_ headline is her name — nothing else. The positioning line does the explaining: "I build social and creator programs for beauty and lifestyle brands in Indonesia."
 
 **2 — Positioning** (`--paper`, `--container-text` offset left within a 12-col grid)
 One 3–4 sentence first-person paragraph, `--fs-body-lg`. Right column: three facts in baseline-band rows — Years active `2023 to present`, Based in `Bandung, Indonesia`, Verticals `Beauty and Fashion` — then the vertical tags. Food & Beverage was removed from the offer, so it appears nowhere. No heading label above it — the paragraph opens the section.
@@ -289,7 +303,7 @@ Short invitation line, primary CTA, then Email / WhatsApp / LinkedIn as baseline
 
 ## 5. Responsive Strategy
 
-**Fluid first, breakpoints second.** The built reference uses **no layout media queries** — every size is `clamp()` and every multi-column block is `repeat(auto-fit, minmax(min(Npx,100%), 1fr))` with `flex-wrap` fallbacks, so the page is correct at *every* width, not at four. Rules that hold everywhere:
+**Fluid first, breakpoints second.** The built reference uses **no layout media queries** — every size is `clamp()` and every multi-column block is `repeat(auto-fit, minmax(min(Npx,100%), 1fr))` with `flex-wrap` fallbacks, so the page is correct at _every_ width, not at four. Rules that hold everywhere:
 
 - `overflow-x: hidden` on body as a guard, never as a fix for a real overflow.
 - Every `minmax()` floor is wrapped in `min(Npx, 100%)`. A bare `minmax(300px,1fr)` overflows a 320px viewport.
@@ -297,16 +311,15 @@ Short invitation line, primary CTA, then Email / WhatsApp / LinkedIn as baseline
 - Hero: text `flex: 1 1 min(430px,100%)`, portrait `flex: 1 1 min(280px,100%)` at `clamp(200px,44vw,470px)`. It stacks by wrapping, and the bottom crop survives.
 - Nav has `min-height`, never a fixed height, because links wrap.
 
-The table below describes the *resulting* behaviour, not implemented breakpoints.
+The table below describes the _resulting_ behaviour, not implemented breakpoints.
 
-
-| Breakpoint | Behaviour |
-|---|---|
-| ≥1280 | Full 12-col. Hero name and portrait side by side. Section padding `192px`. |
-| 1024–1279 | Container fluid, gutters `32px`. Work grid stays 2-up but the 7/5 split flattens to 6/6. |
-| 768–1023 | 6 columns. Practices triad collapses to stacked rows. Hero name above portrait, portrait still bottom-cropped. |
-| 480–767 | 4 columns. Work grid 1-up. Metrics 2×2. Section padding `88px`. |
-| <480 | `--fs-display-xl` bottoms out at `3.4rem`; the name breaks to three lines as in the PDF. Nav links wrap to a second row. |
+| Breakpoint | Behaviour                                                                                                                |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------ |
+| ≥1280      | Full 12-col. Hero name and portrait side by side. Section padding `192px`.                                               |
+| 1024–1279  | Container fluid, gutters `32px`. Work grid stays 2-up but the 7/5 split flattens to 6/6.                                 |
+| 768–1023   | 6 columns. Practices triad collapses to stacked rows. Hero name above portrait, portrait still bottom-cropped.           |
+| 480–767    | 4 columns. Work grid 1-up. Metrics 2×2. Section padding `88px`.                                                          |
+| <480       | `--fs-display-xl` bottoms out at `3.4rem`; the name breaks to three lines as in the PDF. Nav links wrap to a second row. |
 
 Mobile-specific: the wash is repositioned so blush sits behind the name and sage behind the portrait — at narrow widths the horizontal wash reads as a muddy band otherwise. Keep the hero at `100svh` (not `vh`) to avoid mobile-browser chrome jump.
 
@@ -315,12 +328,14 @@ Mobile-specific: the wash is repositioned so blush sits behind the name and sage
 ## 6. Interaction & Motion
 
 **One orchestrated moment — the hero, on load:**
+
 1. Wash fades `0 → 1` over 600ms, `ease-out`.
 2. Name rises 16px per line, 40ms stagger, 500ms ease-out.
 3. Portrait fades and settles `scale(1.02) → 1` over 900ms.
-Total under 1.2s, runs once, never repeats.
+   Total under 1.2s, runs once, never repeats.
 
 **Everything after that is nearly still.**
+
 - Images only: one reveal on entry — opacity `0 → 1` plus 12px rise, 500ms, `once: true`. Text does not animate on scroll.
 - Hover: link underline scale-x 240ms; image saturation 400ms; button `translateY(-1px)` 160ms.
 - Sticky nav transition 200ms.
@@ -335,8 +350,9 @@ Total under 1.2s, runs once, never repeats.
 Supplied so far: name, three role labels, portrait, K mark, Tangerine, brand list, location (Bandung), years active (2023 to present), verticals (Beauty and Fashion).
 
 Still placeholder, must be replaced before launch:
+
 - Positioning paragraph (currently written in her voice as a stand-in).
-- Three campaigns: brand, role, year, one verified metric each. Tiles currently read Lumière Skin / Halo Derma / Rania the Label — invented. Likely real candidates from the brand list: eBright Skin, Omara, PT. Dekatama Centra.
+- Three campaigns: brand, role, year, one verified metric each. Tiles currently read eBright Skin / Omara / PT Pertamina Patra Niaga — invented. Likely real candidates from the brand list: eBright Skin, Omara, PT. Dekatama Centra.
 - The in-depth case study (problem / approach / result + three metrics).
 - The four Results metrics.
 - Testimonial and attribution.
@@ -349,6 +365,7 @@ Still placeholder, must be replaced before launch:
 ## 8. Change log
 
 **2026-08-31 — synced to `Karin Portfolio Landing.dc.html`**
+
 - Display face changed from Bodoni Moda to client's **Tangerine**; display type is now sentence case at `0.01em` tracking, sizes up ~15%. Bodoni Moda retained for the small-label register only. Three families total.
 - Added §2.6b **Brand mark**: calligraphic K, 40px in the topbar, no disc, no wordmark. Favicon is the K on cocoa.
 - Selected work: 4–6 asymmetric tiles → **3 uniform 4:5 tiles**.

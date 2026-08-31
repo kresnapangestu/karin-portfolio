@@ -8,7 +8,10 @@ export function Hero() {
     <section
       id="top"
       className="relative flex min-h-[min(92svh,900px)] flex-col overflow-hidden"
-      style={{ background: "linear-gradient(180deg,#FFFFFF 0%, #FDFBF8 55%, #F7F5F1 100%)" }}
+      style={{
+        background:
+          "linear-gradient(180deg,#FFFFFF 0%, #FDFBF8 55%, #F7F5F1 100%)",
+      }}
     >
       <div
         className="pointer-events-none absolute inset-0 animate-[washIn_600ms_ease-out_both] opacity-[.72]"
@@ -35,9 +38,12 @@ export function Hero() {
             className="m-0 text-[clamp(3.4rem,11vw,9.4rem)] leading-[1.02] tracking-[.01em] text-[var(--ink)]"
             style={{ fontFamily: "var(--font-display)", fontWeight: 400 }}
           >
-            <span className="block animate-[riseIn_500ms_ease-out_both]">Layla</span>
-            <span className="block animate-[riseIn_500ms_40ms_ease-out_both]">Roseanne</span>
-            <span className="block animate-[riseIn_500ms_80ms_ease-out_both]">Karin</span>
+            <span className="block animate-[riseIn_500ms_ease-out_both]">
+              Layla Roseanne
+            </span>
+            <span className="block animate-[riseIn_500ms_40ms_ease-out_both]">
+              Karin
+            </span>
           </h1>
           <p className="m-0 mt-[clamp(24px,3vw,38px)] max-w-[46ch] animate-[riseIn_500ms_140ms_ease-out_both] text-[clamp(1rem,1.15vw,1.125rem)] leading-[1.65] text-[var(--ink-muted)]">
             {SITE.tagline}

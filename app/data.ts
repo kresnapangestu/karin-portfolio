@@ -27,7 +27,8 @@ export const TAGS = ["Beauty", "Fashion"];
 export const PRACTICES = [
   {
     title: "Social Media",
-    description: "Voice, format and cadence written once, then run weekly without drift.",
+    description:
+      "Voice, format and cadence written once, then run weekly without drift.",
     items: [
       "Channel strategy & content pillars",
       "Monthly calendar & production brief",
@@ -37,7 +38,8 @@ export const PRACTICES = [
   },
   {
     title: "KOL & Creators",
-    description: "Casting on fit and comment quality, not follower count. Briefs creators actually enjoy.",
+    description:
+      "Casting on fit and comment quality, not follower count. Briefs creators actually enjoy.",
     items: [
       "Creator sourcing & vetting",
       "Rate negotiation & contracting",
@@ -47,7 +49,8 @@ export const PRACTICES = [
   },
   {
     title: "Digital Marketing",
-    description: "The paid layer that carries what already works organically. Nothing else.",
+    description:
+      "The paid layer that carries what already works organically. Nothing else.",
     items: [
       "Meta & TikTok campaign build",
       "Creative testing framework",
@@ -59,21 +62,21 @@ export const PRACTICES = [
 
 export const WORK = [
   {
-    brand: "Lumière Skin",
+    brand: "eBright Skin",
     year: "2025",
     role: "Social system and KOL casting",
     metric: "4.1× ROAS",
     placeholder: "Campaign still, 4:5",
   },
   {
-    brand: "Halo Derma",
+    brand: "Omara",
     year: "2025",
     role: "Launch content and paid",
     metric: "3.4× ROAS in month one",
     placeholder: "Campaign still, 4:5",
   },
   {
-    brand: "Rania the Label",
+    brand: "PT Pertamina Patra Niaga",
     year: "2024",
     role: "Creator program",
     metric: "61 creators, 9 retained",
@@ -102,7 +105,14 @@ export const CASE_METRICS = [
   { value: "18", caption: "Creators cast, 3 retained" },
 ];
 
-export const BRANDS = ["eBright Skin", "Omara", "Sophia AlJufri", "PT. Dekatama Centra", "Invio", "Pertamina"];
+export const BRANDS = [
+  "eBright Skin",
+  "Omara",
+  "Sophia AlJufri",
+  "PT. Dekatama Centra",
+  "Invio",
+  "Pertamina",
+];
 
 export const RESULTS = [
   { value: "3.6×", caption: "Median ROAS across nine paid social accounts" },
@@ -115,7 +125,7 @@ export const TESTIMONIAL = {
   quote:
     "She is the first person we've worked with who cut the creator list down instead of padding it. The month after she took over, our comments stopped being about price.",
   name: "Amira Wijaya",
-  title: "Brand Lead, Lumière Skin",
+  title: "Brand Lead, eBright Skin",
 };
 
 export const CONTACT_ROWS = [
