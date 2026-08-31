@@ -8,7 +8,7 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 export default async function Image() {
-  const miracleHistory = await readFile(join(process.cwd(), "public/fonts/MiracleHistory.ttf"));
+  const tangerine = await readFile(join(process.cwd(), "public/fonts/Tangerine-Regular.ttf"));
 
   return new ImageResponse(
     (
@@ -25,10 +25,10 @@ export default async function Image() {
         }}
       >
         <div style={{ fontSize: 28, letterSpacing: 4, textTransform: "uppercase", opacity: 0.75 }}>{SITE.role}</div>
-        <div style={{ fontFamily: "Miracle History", fontSize: 128, marginTop: 24, lineHeight: 1 }}>{SITE.name}</div>
+        <div style={{ fontFamily: "Tangerine", fontSize: 128, marginTop: 24, lineHeight: 1 }}>{SITE.name}</div>
         <div style={{ fontSize: 30, marginTop: 32, maxWidth: 900, opacity: 0.85 }}>{SITE.tagline}</div>
       </div>
     ),
-    { ...size, fonts: [{ name: "Miracle History", data: miracleHistory, style: "normal", weight: 400 }] }
+    { ...size, fonts: [{ name: "Tangerine", data: tangerine, style: "normal", weight: 400 }] }
   );
 }

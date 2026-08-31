@@ -12,7 +12,7 @@ Built visual reference: `Karin Portfolio Landing.dc.html` (Omelette project "Por
 - **No border-radius** except on buttons/tags/pills (`--r-pill`), form inputs (`--r-sm`), and nothing else. Images, work tiles and section blocks are square.
 - **Colors: tokens only.** Use only the palette in `docs/karin-design-system.md` §2.1 (`--paper`, `--paper-warm`, `--paper-tint`, `--ink`, `--ink-muted`, `--ink-invert`, `--blush`, `--blush-deep`, `--sage`, `--sage-deep`, `--sand`, `--cocoa`, `--rose`, `--line`). Never introduce ad-hoc hex values.
 - **Three font families, no more:**
-  - `Miracle History` (client-owned script) — display only: hero name, section titles, metric numbers, pull quote, footer wordmark. Sentence case, tracking `0.01em`, minimum 20px. Never uppercase, never tracked wide, never in body copy, buttons, nav or labels.
+  - `Tangerine` (Google Font script) — display only: hero name, section titles, metric numbers, pull quote, footer wordmark. Sentence case, tracking `0.01em`, minimum 20px. Never uppercase, never tracked wide, never in body copy, buttons, nav or labels.
   - `Bodoni Moda` 700 — small labels only: role triad, practice titles, brand list, table values.
   - `Instrument Sans` 400/500 — all reading copy and UI.
 - **Logo:** the K mark (`/assets/logo-k.png`) alone at 40px in the topbar. No tinted disc, no border, no recolor, no wordmark beside it. The cocoa plate exists only in the favicon.

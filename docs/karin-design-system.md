@@ -1,7 +1,7 @@
 # Layla Roseanne Karin — Portfolio Site
 ## Design DNA, Design System & Web Direction
 
-> Source: `karin_portofolio.pdf` (1 page, A4 landscape cover) plus client-supplied assets: the calligraphic **K** mark and the **Miracle History** display typeface. The PDF supplies name, three role labels, one portrait and a visual language. All body copy, case studies and metrics below are structural placeholders and must be replaced with real content.
+> Source: `karin_portofolio.pdf` (1 page, A4 landscape cover) plus the client's calligraphic **K** mark and the **Tangerine** display typeface (Google Fonts, SIL Open Font License). The PDF supplies name, three role labels, one portrait and a visual language. All body copy, case studies and metrics below are structural placeholders and must be replaced with real content.
 >
 > Built reference: `Karin Portfolio Landing.dc.html` (Omelette project "Portfolio landing design system"). That file is the visual source of truth; this doc records its rules.
 
@@ -24,7 +24,7 @@
 **Typography**
 - Two registers: small **bold compact serif** for role labels; large **light high-contrast display serif** for name and `PORTFOLIO`.
 - Zero body copy. Zero sans in the source.
-- **Web override:** the display register is now the client's own calligraphic script, **Miracle History**. Because the letterforms already carry the expression, display type is set in **sentence case with near-zero tracking**, not tracked caps. Tracking is no longer the expressive variable; the script is.
+- **Web override:** the display register is now the calligraphic Google Font **Tangerine**. Because the letterforms already carry the expression, display type is set in **sentence case with near-zero tracking**, not tracked caps. Tracking is no longer the expressive variable; the script is.
 
 **Motifs to carry forward**: full-bleed soft wash · subject cropped by the frame · justified triad · shared baseline pairs · wide tracking · total absence of boxes, rules, borders and shadows.
 
@@ -109,20 +109,13 @@ Two families, both distinct, both faithful to the PDF's registers.
 
 | Role | Family | Weight | Case | Tracking | Line-height |
 |---|---|---|---|---|---|
-| Display (name, section titles, metrics, pull quote, footer wordmark) | **Miracle History** | 400 | Sentence case | `0.01em` | `1.02` |
+| Display (name, section titles, metrics, pull quote, footer wordmark) | **Tangerine** | 400 | Sentence case | `0.01em` | `1.02` |
 | Label (role triad, practice titles, brand list, table values) | **Bodoni Moda** | 700 | Title Case | `0.02em` | `1.2` |
 | Body / UI (paragraphs, nav, buttons, forms) | **Instrument Sans** | 400 / 500 | Sentence case | `0` | `1.65` |
 
-```css
-@font-face {
-  font-family: 'Miracle History';
-  src: url('/fonts/MiracleHistory.ttf') format('truetype');
-  font-weight: 400;
-  font-display: swap;
-}
-```
+Loaded via `next/font/google` (self-hosted at build, weight 400 only). The `opengraph-image.tsx` route reads its own copy at `public/fonts/Tangerine-Regular.ttf` directly, since `next/og` needs raw font bytes rather than a `next/font` handle.
 
-**Three families, and the reason.** Miracle History is client-owned and carries the brand's signature; Bodoni Moda holds the small-label register the PDF establishes (a script is unreadable at 13px); Instrument Sans carries all reading copy. Never add a fourth. Fallback for display: `'Miracle History', 'Bodoni Moda', Didot, serif`.
+**Three families, and the reason.** Tangerine (Google Font, SIL Open Font License) carries the brand's script signature; Bodoni Moda holds the small-label register the PDF establishes (a script is unreadable at 13px); Instrument Sans carries all reading copy. Never add a fourth. Fallback for display: `'Tangerine', 'Bodoni Moda', Didot, serif`.
 
 **Display rules for the script face**
 - Never UPPERCASE, never tracked wider than `0.02em`. Its swashes collide.
@@ -130,7 +123,7 @@ Two families, both distinct, both faithful to the PDF's registers.
 - Minimum display size 20px. Below that, use Bodoni Moda 700 instead.
 - Never in a paragraph, a button, a nav item, a form label, or on the wash at small size.
 
-UI fallback: `'Instrument Sans', system-ui, sans-serif`. No licensed display upgrade needed, the client's own face is the display voice.
+UI fallback: `'Instrument Sans', system-ui, sans-serif`. No licensed display upgrade needed — Tangerine (Google Font, open license) is the display voice.
 
 ```css
 --fs-display-xl: clamp(3.4rem, 11vw, 9.4rem);     /* hero name */
@@ -339,7 +332,7 @@ Total under 1.2s, runs once, never repeats.
 
 ## 7. Content still required
 
-Supplied so far: name, three role labels, portrait, K mark, Miracle History, brand list, location (Bandung), years active (2023 to present), verticals (Beauty and Fashion).
+Supplied so far: name, three role labels, portrait, K mark, Tangerine, brand list, location (Bandung), years active (2023 to present), verticals (Beauty and Fashion).
 
 Still placeholder, must be replaced before launch:
 - Positioning paragraph (currently written in her voice as a stand-in).
@@ -356,7 +349,7 @@ Still placeholder, must be replaced before launch:
 ## 8. Change log
 
 **2026-08-31 — synced to `Karin Portfolio Landing.dc.html`**
-- Display face changed from Bodoni Moda to client's **Miracle History**; display type is now sentence case at `0.01em` tracking, sizes up ~15%. Bodoni Moda retained for the small-label register only. Three families total.
+- Display face changed from Bodoni Moda to client's **Tangerine**; display type is now sentence case at `0.01em` tracking, sizes up ~15%. Bodoni Moda retained for the small-label register only. Three families total.
 - Added §2.6b **Brand mark**: calligraphic K, 40px in the topbar, no disc, no wordmark. Favicon is the K on cocoa.
 - Selected work: 4–6 asymmetric tiles → **3 uniform 4:5 tiles**.
 - Location: Jakarta → **Bandung**; scope "Indonesia · SEA" → **Indonesia**.

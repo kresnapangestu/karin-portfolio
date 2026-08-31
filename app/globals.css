@@ -27,7 +27,7 @@
 
   --line: #e8e2da;
 
-  --font-display: var(--font-miracle-history), var(--font-bodoni-moda), Didot, Georgia, serif;
+  --font-display: var(--font-tangerine), var(--font-bodoni-moda), Didot, Georgia, serif;
   --font-label: var(--font-bodoni-moda), Didot, Georgia, serif;
   --font-body: var(--font-instrument-sans), system-ui, sans-serif;
 }
@@ -62,13 +62,28 @@ html {
   scroll-behavior: smooth;
 }
 
-body {
-  margin: 0;
-  overflow-x: hidden;
-  background: var(--paper);
-  color: var(--ink);
-  font-family: var(--font-body);
-  -webkit-font-smoothing: antialiased;
+@layer base {
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a {
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: var(--rose);
+  }
+
+  ::selection {
+    background: var(--blush);
+  }
 }
 
 .link-underline {
@@ -91,19 +106,6 @@ body {
 .link-underline:hover::after,
 .link-underline:focus-visible::after {
   transform: scaleX(1);
-}
-
-a {
-  color: var(--ink);
-  text-decoration: none;
-}
-
-a:hover {
-  color: var(--rose);
-}
-
-::selection {
-  background: var(--blush);
 }
 
 @keyframes riseIn {

@@ -4,9 +4,7 @@ export const SITE = {
   tagline:
     "I build social and creator programs for beauty and lifestyle brands in Indonesia: content systems, KOL casting, and the paid layer that carries them.",
   email: "hello@laylakarin.com",
-  whatsapp: "+62 812 3456 7890",
-  whatsappHref: "https://wa.me/6281234567890",
-  linkedin: "https://linkedin.com/",
+  linkedin: "https://www.linkedin.com/in/layla-roseanne-karin/",
   city: "Bandung",
   country: "Indonesia",
 };
@@ -122,6 +120,5 @@ export const TESTIMONIAL = {
 
 export const CONTACT_ROWS = [
   { label: "Email", value: SITE.email, href: `mailto:${SITE.email}` },
-  { label: "WhatsApp", value: SITE.whatsapp, href: SITE.whatsappHref },
   { label: "LinkedIn", value: "Layla R. Karin", href: SITE.linkedin },
 ];

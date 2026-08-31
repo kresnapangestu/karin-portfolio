@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import { Bodoni_Moda, Instrument_Sans } from "next/font/google";
-import localFont from "next/font/local";
+import { Bodoni_Moda, Instrument_Sans, Tangerine } from "next/font/google";
 import { SITE } from "./data";
 import "./globals.css";
 
@@ -17,9 +16,10 @@ const instrumentSans = Instrument_Sans({
   display: "swap",
 });
 
-const miracleHistory = localFont({
-  src: "../public/fonts/MiracleHistory.ttf",
-  variable: "--font-miracle-history",
+const tangerine = Tangerine({
+  variable: "--font-tangerine",
+  subsets: ["latin"],
+  weight: "400",
   display: "swap",
 });
 
@@ -81,7 +81,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${bodoniModa.variable} ${instrumentSans.variable} ${miracleHistory.variable} antialiased`}
+      className={`${bodoniModa.variable} ${instrumentSans.variable} ${tangerine.variable} antialiased`}
     >
       <body className="min-h-full flex flex-col">
         <script

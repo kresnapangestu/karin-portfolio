@@ -24,9 +24,6 @@ export function SiteFooter() {
               <p className="m-0 mt-[clamp(20px,2.5vw,32px)] max-w-[40ch] text-base leading-[1.65] text-[rgba(250,248,245,.78)]">
                 Tell me the brand, the quarter and the budget shape. I&apos;ll tell you honestly whether social, creators or paid is the thing to fix first.
               </p>
-              <Button href={`mailto:${SITE.email}`} variant="inverse" className="mt-[clamp(24px,3vw,36px)]">
-                Send the brief
-              </Button>
             </div>
           </Reveal>
           <Reveal delay={100}>
@@ -37,6 +34,9 @@ export function SiteFooter() {
               <p className="m-0 mt-[22px] text-[13px] leading-[1.6] text-[rgba(250,248,245,.6)]">
                 Based in {SITE.city}. Working with brands across {SITE.country}. Replies within two working days.
               </p>
+              <Button href={`mailto:${SITE.email}`} variant="inverse" className="mt-[clamp(24px,3vw,36px)] self-start">
+                Send the brief
+              </Button>
             </div>
           </Reveal>
         </div>
