@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# AI tools (local/machine state only — CLAUDE.md and AGENTS.md stay tracked)
+.claude/
+.cursor/
+.windsurf/
+.aider*
+.copilot/
+*.local.md
