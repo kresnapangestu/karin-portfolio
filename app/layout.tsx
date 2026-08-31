@@ -41,6 +41,11 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: SITE.name }],
   alternates: { canonical: "/" },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large" },
+  },
   icons: {
     icon: "/assets/favicon-k.png",
     apple: "/assets/favicon-k.png",
@@ -74,6 +79,8 @@ const personJsonLd = {
     addressLocality: SITE.city,
     addressCountry: SITE.country,
   },
+  areaServed: SITE.country,
+  knowsAbout: ["Social Media Marketing", "KOL Management", "Creator Marketing", "Digital Marketing", "Beauty Industry Marketing"],
   sameAs: [SITE.linkedin],
 };
 
