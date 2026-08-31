@@ -130,5 +130,5 @@ export const TESTIMONIAL = {
 
 export const CONTACT_ROWS = [
   { label: "Email", value: SITE.email, href: `mailto:${SITE.email}` },
-  { label: "LinkedIn", value: "Layla R. Karin", href: SITE.linkedin },
+  { label: "LinkedIn", value: "Layla Roseanne karin", href: SITE.linkedin },
 ];
